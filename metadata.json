@@ -1,0 +1,8 @@
+{
+  "name": "KurdCinema",
+  "description": "أكبر مجتمع لمحبي الأفلام والدردشة في كوردستان والوطن العربي.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

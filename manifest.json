@@ -1,0 +1,25 @@
+
+{
+  "name": "CineChat Movie Community",
+  "short_name": "CineChat",
+  "description": "Premium Movie Discussions & Account Store",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0a",
+  "theme_color": "#e50914",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5977/5977590.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5977/5977590.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["entertainment", "social"]
+}
